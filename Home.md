@@ -1,1 +1,2 @@
 # Why Node? 
+Because work with one language allows developers to have a bigger stack of kinds of technologies, using the same format for the data (JSON), working with databases written in Javascript too, like MongoDB. All this gives an optimus use of resources of a developer.
